@@ -1,0 +1,87 @@
+# ==============================================================================
+# Buddha WM — .gitignore
+# Excludes experimental data, checkpoints, logs, third-party reference repos,
+# and paper manuscripts/drafts so only clean release code is committed.
+# ==============================================================================
+
+# --- Papers, manuscripts & internal reports ---
+buddha_wm_icml/
+paper/
+ANALYSIS_REPORT.md
+*.pdf
+*.tex
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+
+# --- Third-party reference codebases & baselines ---
+reference/
+third_party/
+
+# --- Experimental runs, checkpoints, logs & outputs ---
+runs/
+saved_best_94p7/
+analysis/
+logs/
+outputs/
+wandb_logs/
+wandb/
+
+# --- Datasets & storage directories ---
+data/
+data_ext/
+datasets/
+checkpoints/
+swm_home/
+
+# --- Model weights, data & media artifacts ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.zst
+*.tar
+*.tar.gz
+*.zip
+*.mp4
+*.avi
+*.mov
+*.gif
+*.jsonl
+*.log
+*.tmp
+*.bak
+
+# --- Python & virtual environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+venvs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- OS & IDE files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
